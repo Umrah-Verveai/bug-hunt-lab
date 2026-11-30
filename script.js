@@ -11,7 +11,7 @@ const challenges = [
         "Broken paragraph structure"
     ],
     hint: "Check heading tags and CSS property names carefully.",
-    html: `<h1>John Doe</h1>
+    html: `<h1>John Doe
 <p>Frontend Developer</p>`,
 
     css: `h1{
@@ -37,14 +37,13 @@ font-size:18px;
         "Button type issue",
         "Table border styling issue"
     ],
-    hint: "Ensure forms and tables are properly structured.",
-    html: `<form>
+    hint: "Ensure forms are properly closed and CSS properties are spelled correctly.",
+   html: `<form>
 <input placeholder="Name">
-<button type="submit">Register</button>
-</form>`,
+<button>Register</button>`,
 
     css: `table{
-border:1px solid black;
+boder:1px solid black;
 }`,
 
     validate: (html, css) =>
@@ -69,9 +68,8 @@ border:1px solid black;
 </div>`,
 
     css: `.gallery{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:15px;
+    display:block;
+
 }`,
 
     validate: (html, css) =>
