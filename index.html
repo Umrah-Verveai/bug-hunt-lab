@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bug Hunt Lab | Frontend Debugging Arena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div class="brand">🐞 BUG HUNT <span>LAB</span></div>
+    <div class="user-area">
+        <input id="internName" placeholder="Enter your name" maxlength="25">
+        <span id="totalScore">⭐ 0 Points</span>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <div>
+            <p class="eyebrow">FRONTEND DEVELOPMENT INTERNSHIP</p>
+            <h1>Find the bugs.<br><span>Fix the code.</span></h1>
+            <p>Think like a developer. Debug like a pro. Complete challenges and earn points!</p>
+        </div>
+        <div class="hero-icon">💻</div>
+    </section>
+
+    <section class="stats">
+        <div class="stat-card">
+            <span>🎯</span>
+            <div><strong id="completedCount">0/5</strong><small>Challenges completed</small></div>
+        </div>
+        <div class="stat-card">
+            <span>⭐</span>
+            <div><strong id="scoreCard">0</strong><small>Total points</small></div>
+        </div>
+        <div class="stat-card">
+            <span>🔥</span>
+            <div><strong id="progressPercent">0%</strong><small>Overall progress</small></div>
+        </div>
+    </section>
+
+    <section class="progress-area">
+        <div class="progress-label">
+            <strong>Your progress</strong>
+            <span id="progressText">0 of 5 challenges completed</span>
+        </div>
+        <div class="progress-track">
+            <div id="progressBar"></div>
+        </div>
+    </section>
+
+    <section class="workspace">
+
+        <aside class="sidebar">
+            <h3>CHALLENGES</h3>
+            <div id="challengeList"></div>
+
+            <div class="leaderboard">
+                <h3>🏆 LEADERBOARD</h3>
+                <div id="leaderboardList">No scores yet.</div>
+                <small>Scores are saved on this device.</small>
+            </div>
+        </aside>
+
+        <div class="main-content">
+
+            <section class="challenge-info">
+                <div>
+                    <span id="levelLabel" class="level">LEVEL 1</span>
+                    <h2 id="challengeTitle">Personal Profile Page</h2>
+                    <p id="challengeDescription"></p>
+                </div>
+                <div class="points">⭐ 50 POINTS</div>
+            </section>
+
+            <section class="instructions">
+                <h3>🎯 Your Mission</h3>
+                <p id="mission"></p>
+                <div id="bugList"></div>
+
+                <button id="hintBtn" class="secondary-btn">💡 Show Hint</button>
+                <p id="hintText" class="hint hidden"></p>
+            </section>
+
+            <section class="editor-section">
+                <div class="editor-heading">
+                    <h3>🛠️ Code Editor</h3>
+                    <span>Edit the code to fix the bugs</span>
+                </div>
+
+                <div class="editors">
+                    <div class="editor-box">
+                        <div class="editor-title html-title">
+                            <span>● HTML</span>
+                            <span>index.html</span>
+                        </div>
+                        <textarea id="htmlEditor" spellcheck="false"></textarea>
+                    </div>
+
+                    <div class="editor-box">
+                        <div class="editor-title css-title">
+                            <span>● CSS</span>
+                            <span>style.css</span>
+                        </div>
+                        <textarea id="cssEditor" spellcheck="false"></textarea>
+                    </div>
+                </div>
+
+                <div class="actions">
+                    <button id="runBtn" class="run-btn">▶ Run Preview</button>
+                    <button id="checkBtn" class="check-btn">✓ Check My Solution</button>
+                    <button id="resetBtn" class="secondary-btn">↻ Reset</button>
+                    <button id="nextBtn" class="next-btn" disabled>Next Challenge →</button>
+                </div>
+
+                <div id="feedback" class="feedback">
+                    Start by inspecting the code and finding the bugs!
+                </div>
+            </section>
+
+            <section class="preview-section">
+                <div class="preview-heading">
+                    <h3>🌐 Live Website Preview</h3>
+                    <span>Changes appear when you click Run Preview</span>
+                </div>
+                <iframe id="preview" title="Challenge website preview"
+                    sandbox="allow-same-origin"></iframe>
+            </section>
+
+        </div>
+    </section>
+
+    <section class="rules">
+        <h3>📌 Rules of the Bug Hunt</h3>
+        <div class="rule-grid">
+            <p>01. Inspect the HTML and CSS carefully.</p>
+            <p>02. Identify and fix the issues yourself.</p>
+            <p>03. Use hints when you get stuck.</p>
+            <p>04. Test your solution before submitting.</p>
+        </div>
+    </section>
+
+    <footer>
+        Built for the Engineering Internship Programme · Bug Hunt Lab
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
