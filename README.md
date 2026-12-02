@@ -44,18 +44,7 @@ Help interns develop practical debugging skills by identifying and fixing errors
 
 No installation or backend is required.
 
-## 🌐 Deploy Using GitHub Pages
-
-1. Upload all four files to your GitHub repository.
-2. Open repository Settings.
-3. Select Pages.
-4. Choose Deploy from a branch.
-5. Select the `main` branch and `/ (root)` folder.
-6. Click Save.
-
-Your website will be available through your GitHub Pages URL.
-
-## 🏆 Internship Activity
+## 🏆 Activity
 
 Each intern should:
 - Complete all five challenges.
