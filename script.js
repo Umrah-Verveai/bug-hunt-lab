@@ -12,9 +12,9 @@ const challenges = [
     ],
     hint: "Check heading tags and HTML nesting carefully.",
     html: `<h1>John Doe
-<p>Frontend Developer</p>`,
+<p>Frontend Developer<p>`,
     css: `h1{
-color:blue;
+font-color:blue;
 }
 
 p{
