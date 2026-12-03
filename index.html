@@ -12,9 +12,18 @@
 <header class="topbar">
     <div class="brand">🐞 BUG HUNT <span>LAB</span></div>
     <div class="user-area">
-        <input id="internName" placeholder="Enter your name" maxlength="25">
-        <span id="totalScore">⭐ 0 Points</span>
-    </div>
+    <input
+        id="internName"
+        placeholder="Enter your name"
+        maxlength="25"
+    >
+
+    <button id="startBtn" class="check-btn">
+        Start Challenge
+    </button>
+
+    <span id="totalScore">⭐ 0 Points</span>
+</div>
 </header>
 
 <main class="container">
@@ -53,17 +62,12 @@
         </div>
     </section>
 
-    <section class="workspace">
+    <section class="workspace" id="workspace" hidden>
 
         <aside class="sidebar">
             <h3>CHALLENGES</h3>
             <div id="challengeList"></div>
 
-            <div class="leaderboard">
-                <h3>🏆 LEADERBOARD</h3>
-                <div id="leaderboardList">No scores yet.</div>
-                <small>Scores are saved on this device.</small>
-            </div>
         </aside>
 
         <div class="main-content">
@@ -80,11 +84,18 @@
             <section class="instructions">
                 <h3>🎯 Your Mission</h3>
                 <p id="mission"></p>
+                <div class="expected-design">
+                    <h4>🖼️ Expected Website Design</h4>
+                    <img id="missionImage"
+                        src=""
+                        alt="Expected website design">
+                </div>
                 <div id="bugList"></div>
-
+                
                 <button id="hintBtn" class="secondary-btn">💡 Show Hint</button>
                 <p id="hintText" class="hint hidden"></p>
             </section>
+            
 
             <section class="editor-section">
                 <div class="editor-heading">
