@@ -65,13 +65,24 @@ body {
 
 .hero {
     background: linear-gradient(120deg, #211b4d, #6957e8);
-    padding: 40px;
-    border-radius: 18px;
+    padding: 22px 30px;
+    border-radius: 14px;
     color: white;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 25px;
+    margin-bottom: 20px;
+    min-height: 150px;
+}
+
+.hero h1 {
+    font-size: 32px;
+    line-height: 1.1;
+    margin-bottom: 8px;
+}
+
+.hero-icon {
+    font-size: 60px;
 }
 
 .eyebrow {
