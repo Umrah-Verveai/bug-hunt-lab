@@ -550,3 +550,45 @@ footer {
         margin-left: 0;
     }
 }
+
+/* EXPECTED DESIGN IMAGE */
+
+.expected-design {
+    margin: 20px 0;
+    padding: 15px;
+    background: #f8f9ff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.expected-design h4 {
+    margin-bottom: 12px;
+    color: var(--dark);
+}
+
+.expected-design img {
+    display: block;
+    width: 350px;
+    height: 200px;
+    max-width: 100%;
+    object-fit: contain;
+    margin: auto;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: white;
+}
+#startBtn {
+    background: #159b69;
+    color: white;
+}
+
+#startBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Keep workspace hidden until student starts */
+[hidden] {
+    display: none !important;
+}
+
