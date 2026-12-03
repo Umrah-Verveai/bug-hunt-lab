@@ -669,6 +669,11 @@ startBtn.addEventListener("click", () => {
     loadChallenge(0);
 
     updateStats();
+    
+    document.getElementById("challengeTitle").scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
 });
 
 // =====================================
